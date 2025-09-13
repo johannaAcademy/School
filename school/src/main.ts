@@ -1,5 +1,11 @@
 import { createApp } from 'vue'
-import './style.css'
 import App from './App.vue'
+import router from './router'
+import { i18n } from './i18n'
 
-createApp(App).mount('#app')
+// Global styles
+import './styles/variables.css'
+import './styles/base.css'
+import './styles/components.css'
+
+createApp(App).use(router).use(i18n).mount('#app')

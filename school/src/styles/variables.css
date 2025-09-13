@@ -1,0 +1,49 @@
+:root {
+  /* Fonts */
+  --font-sans: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --font-serif: "Playfair Display", serif;
+
+  /* Shared */
+  --glass-blur: 12px;
+
+  /* Brand */
+  --color-primary: #6d28d9; /* purple */
+  --color-secondary: #2563eb; /* blue */
+  --color-accent: #db2777; /* pink */
+  --grad-primary: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 55%, var(--color-accent) 100%);
+}
+
+/* Dark theme */
+:root[data-theme="dark"] {
+  /* App surfaces */
+  --bg: radial-gradient(800px 400px at -10% -10%, rgba(124,58,237,0.8), transparent 60%),
+        radial-gradient(700px 400px at 110% -10%, rgba(37,99,235,0.8), transparent 60%),
+        #0b1220;
+  --header-bg: linear-gradient(180deg, rgba(109,40,217,0.50), rgba(37,99,235,0.32)), rgba(11,18,32,0.75);
+  --footer-bg: rgba(11, 18, 32, 0.75);
+  --color-card: #0f172a; /* solid dark surface for contrast */
+  --color-border: rgba(255,255,255,0.10);
+
+  /* Text */
+  --color-ink: #f7f8ff;         /* text on dark surfaces/cards */
+  --color-muted: #c2cae5;       /* secondary on dark */
+  --color-ink-light: #f7f8ff;   /* safety for any light-surface refs */
+  --color-muted-light: #c2cae5;
+}
+
+/* Light theme */
+:root[data-theme="light"] {
+  --bg: radial-gradient(1000px 500px at -10% -10%, rgba(124,58,237,0.08), transparent 50%),
+        radial-gradient(900px 500px at 110% -10%, rgba(37,99,235,0.08), transparent 50%),
+        #ffffff;
+  --header-bg: linear-gradient(180deg, rgba(124,58,237,0.10), rgba(37,99,235,0.08)), rgba(255,255,255,0.88);
+  --footer-bg: rgba(255,255,255,0.86);
+  --color-card: #ffffff;
+  --color-border: #e5e7eb;
+
+  /* Text */
+  --color-ink: #0f172a;         /* text on light cards */
+  --color-muted: #475569;       /* secondary on light */
+  --color-ink-light: #0f172a;   /* text on pure white */
+  --color-muted-light: #475569;
+}
